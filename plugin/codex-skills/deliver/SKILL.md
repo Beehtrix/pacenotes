@@ -1,6 +1,6 @@
 ---
 name: deliver
-description: "Deliver a ready issue to its merge: implement it in a worktree, review and fix it in a loop, prove its acceptance criteria, merge it. 'deliver #12', 'ship #12', 'do ticket #12 and merge it', 'resume #12'."
+description: "Deliver a ready issue to its merge: implement it in a worktree, review and fix it in a loop, prove its acceptance criteria, merge it. 'deliver #12', 'do ticket #12 and merge it', 'resume #12'."
 ---
 
 # Deliver a ready issue
